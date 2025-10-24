@@ -1,0 +1,31 @@
+{
+  "owner": "Your Name",
+  "semester": "Fall 2025",
+  "goals": [
+    {
+      "skill": "Python",
+      "target_level": 4
+    },
+    {
+      "skill": "Data Visualization",
+      "target_level": 3
+    },
+    {
+      "skill": "Algorithms",
+      "target_level": 4
+    },
+    {
+      "skill": "Linear Algebra",
+      "target_level": 3
+    }
+  ],
+  "weekly_targets": {
+    "study_hours": 14,
+    "topics": [
+      "Python",
+      "Algorithms",
+      "Linear Algebra",
+      "Data Visualization"
+    ]
+  }
+}
